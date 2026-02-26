@@ -2,13 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Travel Clinics Manchester</title>
 <meta name="description" content="Professional travel vaccinations and health consultations in Manchester for safe international travel.">
 </head>
-
-<body>
-
-<h1>Travel Clinics Manchester – Professional Travel Vaccinations</h1>
 
 <p>
 International travel is exciting, but protecting your health before departure is essential. <strong>Travel Clinics Manchester</strong> provide professional travel vaccinations, health consultations, and preventive care tailored to your destination. Different countries carry different health risks, including infectious diseases that may not be common in the UK. A trusted travel clinic ensures you receive the appropriate vaccines, medications, and advice to stay safe during your trip. Whether you are travelling for business, leisure, study, or pilgrimage, early preparation helps prevent illness and travel disruptions. Visiting a qualified travel clinic in Manchester ensures peace of mind and safe international travel.
